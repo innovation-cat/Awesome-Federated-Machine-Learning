@@ -5135,6 +5135,11 @@ Developing a federated learning framework from scratch is very time-consuming, e
         <td class=xl6619452 width=815 style='width:611pt' align="center"><a href="https://ieeexplore.ieee.org/document/9826069">Scalable federated machine learning with FEDn</a></td>
 		<td class=xl6619452 width=815 style='width:611pt' align="center"><a href="https://scaleoutsystems.com/">Scaleout Systems</a></td>
 	</tr>
+	<tr height=19 style='height:14.25pt'>
+    	<td rowspan=1 height=19 class=xl6519452 style='height:85.5pt' align="center"><a href="https://github.com/londonaicentre/FLIP">FLIP</a></td>
+    	<td class=xl6619452 width=815 style='width:611pt' align="center"></td>
+		<td class=xl6619452 width=815 style='width:611pt' align="center"><a href="https://londonaicentreflip.readthedocs.io/en/latest/">London AI Centre</a></td>
+	</tr>
 </table>
 
 
